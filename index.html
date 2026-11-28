@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Affordable website design and development. Helping startups and small businesses in Secunda and Embalenhle build their online presence.">
-<title>Secunda Gone Digital | Web Design &amp; Development</title>
+<meta name="description" content="Professional website design and development for professional businesses in Secunda and Embalenhle. Credible, modern, mobile-friendly websites at fair prices.">
+<title>Secunda Gone Digital | Professional Web Design &amp; Development</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -134,6 +134,16 @@ background:linear-gradient(135deg,#453b32,#777b60)}
 .q-foot small{color:var(--muted);font-size:12.5px}
 .q-foot .button{padding:15px 30px}
 
+/* why */
+.why{background:var(--white);border-top:1px solid #eee8de;border-bottom:1px solid #eee8de}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #ddd4c5}
+.why-item{padding:30px 26px 10px 0;margin-right:26px;border-right:1px solid #e6dfd3}
+.why-item:last-child{border-right:0;margin-right:0}
+.why-no{font-family:'Playfair Display',serif;font-size:32px;color:var(--olive);display:block;margin-bottom:14px}
+.why-item h3{font-size:20px;margin-bottom:10px}
+.why-item p{color:var(--muted);font-size:14px}
+@media (max-width:900px){.why-grid{grid-template-columns:1fr 1fr}.why-item{border-right:0;margin-right:0;border-bottom:1px solid #e6dfd3;padding:26px 10px 24px 0}}
+@media (max-width:560px){.why-grid{grid-template-columns:1fr}}
 /* faq */
 .faq{max-width:780px}
 .faq-item{border-bottom:1px solid #ddd4c5}
@@ -166,9 +176,7 @@ footer{padding:25px 0;text-align:center;font-size:13px;color:var(--muted)}
 #top.show{opacity:1;pointer-events:auto}
 
 /* reveal */
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 /* finishing touches */
 ::selection{background:var(--olive);color:#fff}
@@ -256,24 +264,24 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
 <section class="hero" id="home">
  <div class="hero-bg" data-speed="0.3"></div>
  <div class="container">
-  <div class="eyebrow">Web Design &amp; Development</div>
+  <div class="eyebrow">Professional Web Design &amp; Development</div>
   <h1>Building websites for <span class="rotator" id="rotator">startups</span></h1>
-  <p>We help startups, entrepreneurs and small businesses establish their online presence through clean, modern and affordable websites.</p>
-  <a href="#quote" class="button">Get a free quote</a>
+  <p>We design and build clean, credible websites that give professional businesses the online presence their reputation deserves.</p>
+  <a href="#quote" class="button">Request a free quote</a>
   <a href="#services" class="button button-outline">Explore services</a>
  </div>
  <div class="scroll-cue">SCROLL ↓</div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Web Design</span><span>Responsive Websites</span><span>Business Websites</span><span>Website Redesign</span><span>Mobile Friendly</span><span>Affordable</span><span>Secunda</span><span>Embalenhle</span><span>Web Design</span><span>Responsive Websites</span><span>Business Websites</span><span>Website Redesign</span><span>Mobile Friendly</span><span>Affordable</span><span>Secunda</span><span>Embalenhle</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Professional Design</span><span>Business Websites</span><span>Credible Branding</span><span>Responsive Development</span><span>Website Redesign</span><span>Fast &amp; Mobile-Friendly</span><span>Secunda</span><span>Embalenhle</span><span>Professional Design</span><span>Business Websites</span><span>Credible Branding</span><span>Responsive Development</span><span>Website Redesign</span><span>Fast &amp; Mobile-Friendly</span><span>Secunda</span><span>Embalenhle</span></div></div>
 
 <section class="about" id="about">
  <div class="container about-grid">
   <div class="reveal">
    <div class="eyebrow">A little about us</div>
    <h2 class="section-heading">Hello, we are Secunda Gone Digital.</h2>
-   <p>We are a small, independent web design and development studio with a passion for technology, programming and creating meaningful digital experiences.</p>
-   <p>Our goal is to help businesses build a professional online presence without making website development unnecessarily expensive, particularly around Secunda and Embalenhle.</p>
+   <p>We are a web design and development studio focused on one thing: giving professional businesses a website that looks as credible and capable as the work they do.</p>
+   <p>Clients come to us for clean design, careful development and clear communication, at fair prices. We work with firms, entrepreneurs and growing companies around Secunda and Embalenhle.</p>
   </div>
  </div>
 </section>
@@ -284,10 +292,24 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
   <h2 class="section-heading reveal">Our Services</h2>
   <p class="section-intro reveal">Practical website solutions designed to help businesses establish and grow their online presence.</p>
   <div class="services-grid">
-   <div class="service-card reveal"><div class="service-number">01 / DESIGN</div><h3>Website Design</h3><p>Clean, modern and visually appealing designs that reflect your business identity and make a positive first impression.</p></div>
+   <div class="service-card reveal"><div class="service-number">01 / DESIGN</div><h3>Website Design</h3><p>Refined, modern designs that reflect your brand and make the strong first impression your business deserves.</p></div>
    <div class="service-card reveal"><div class="service-number">02 / DEVELOPMENT</div><h3>Website Development</h3><p>Responsive websites built to work across smartphones, tablets and desktop computers.</p></div>
-   <div class="service-card reveal"><div class="service-number">03 / BUSINESS</div><h3>Business Websites</h3><p>Professional websites for small businesses, entrepreneurs and startups looking to reach more customers online.</p></div>
+   <div class="service-card reveal"><div class="service-number">03 / BUSINESS</div><h3>Business Websites</h3><p>Credible, professional websites for firms, consultancies and established businesses that want to win more clients online.</p></div>
    <div class="service-card reveal"><div class="service-number">04 / REDESIGN</div><h3>Website Redesign</h3><p>Improving existing websites with a cleaner layout, better appearance and a more user-friendly experience.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="why" id="why">
+ <div class="container">
+  <div class="eyebrow reveal">Why professional businesses choose us</div>
+  <h2 class="section-heading reveal">Your website is your first meeting.</h2>
+  <p class="section-intro reveal">Clients judge a business within seconds of landing on its site. We make sure that first impression is a confident one.</p>
+  <div class="why-grid">
+   <div class="why-item reveal"><span class="why-no">01</span><h3>Credible first impression</h3><p>Clean layouts, considered typography and a consistent look that signals a trustworthy business.</p></div>
+   <div class="why-item reveal"><span class="why-no">02</span><h3>Fast and mobile-ready</h3><p>Sites that load quickly and read perfectly on any phone, tablet or desktop.</p></div>
+   <div class="why-item reveal"><span class="why-no">03</span><h3>Built to bring enquiries</h3><p>Clear calls to action and easy contact options, so visitors become clients.</p></div>
+   <div class="why-item reveal"><span class="why-no">04</span><h3>Clear, reliable service</h3><p>Straightforward timelines, honest pricing and prompt replies from start to launch.</p></div>
   </div>
  </div>
 </section>
@@ -295,9 +317,9 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
 <section class="band">
  <div class="band-bg" data-speed="0.25"></div>
  <div class="container reveal">
-  <div class="eyebrow">Affordable digital solutions</div>
-  <h2>Your business deserves a place online.</h2>
-  <p>Starting a business is already challenging. Getting a professional website shouldn't have to be. We aim to provide reasonably priced website solutions for startups and small businesses.</p>
+  <div class="eyebrow">Professional results, fair prices</div>
+  <h2>A website as professional as the business behind it.</h2>
+  <p>You have built a reputation. We build the website that reflects it, with a polished design, dependable development and pricing that stays fair.</p>
   <a href="#quote" class="button">Discuss your website</a>
  </div>
 </section>
@@ -306,15 +328,15 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
  <div class="container">
   <div class="eyebrow reveal">Why work with us</div>
   <h2 class="section-heading reveal">Our Approach</h2>
-  <p class="section-intro reveal">We believe good websites should be simple, accessible and useful.</p>
+  <p class="section-intro reveal">Good business websites are clear, credible and easy to use.</p>
   <div class="tabs reveal" role="tablist">
    <button class="tab on" data-t="0">Personal Attention</button>
-   <button class="tab" data-t="1">Affordable Solutions</button>
-   <button class="tab" data-t="2">Continuous Growth</button>
+   <button class="tab" data-t="1">Professional Standards</button>
+   <button class="tab" data-t="2">Continuous Improvement</button>
   </div>
   <div class="tab-panel on"><h3>Personal Attention</h3><p>We take time to understand your business and what you want your website to achieve, before a single line of code is written.</p></div>
-  <div class="tab-panel"><h3>Affordable Solutions</h3><p>Our focus is on practical website solutions that are accessible to smaller businesses and startups.</p></div>
-  <div class="tab-panel"><h3>Continuous Growth</h3><p>As we develop our skills, we keep improving the quality and functionality of the websites we create.</p></div>
+  <div class="tab-panel"><h3>Professional Standards</h3><p>Every site is designed and built to a high standard, so it represents your business well. And our pricing stays fair.</p></div>
+  <div class="tab-panel"><h3>Continuous Improvement</h3><p>We keep refining our craft, so the websites we deliver get sharper, faster and more effective over time.</p></div>
  </div>
 </section>
 
@@ -339,7 +361,7 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
     <div class="eyebrow">Start here</div>
     <h2>Build your quote request</h2>
     <p>Answer a few quick questions and we'll send your details straight to WhatsApp.</p>
-    <ul class="q-points"><li>Free, no-obligation quote</li><li>Reply within one working day</li><li>Honest, affordable pricing</li></ul>
+    <ul class="q-points"><li>Free, no-obligation quote</li><li>Reply within one working day</li><li>Clear, fair pricing</li></ul>
     <div class="q-summary">
      <h4>Your request</h4>
      <div class="q-row"><span>Service</span><span id="s-need"></span></div>
@@ -358,7 +380,7 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
      <div class="opts four" data-group="biz">
       <button type="button" class="opt on" data-v="Startup">Startup</button>
       <button type="button" class="opt" data-v="Small business">Small business</button>
-      <button type="button" class="opt" data-v="Entrepreneur">Entrepreneur</button>
+      <button type="button" class="opt" data-v="Professional firm">Professional firm</button>
       <button type="button" class="opt" data-v="Other">Other</button>
      </div></div>
     <div class="q-step"><div class="q-step-head"><span class="q-num">3</span><h3>How big is the site?</h3></div>
@@ -383,7 +405,7 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
   <div class="faq reveal">
    <div class="faq-item"><button class="faq-q">How long does a website take?</button><div class="faq-a"><p>A simple one-page site can often be ready within a couple of weeks. Larger sites take longer, and we'll agree a timeline before we start.</p></div></div>
    <div class="faq-item"><button class="faq-q">Will it work on phones?</button><div class="faq-a"><p>Yes. Every site is built to be responsive, so it looks good on smartphones, tablets and computers.</p></div></div>
-   <div class="faq-item"><button class="faq-q">Do you only work in Secunda?</button><div class="faq-a"><p>We focus on Secunda and Embalenhle, but we're happy to chat about projects elsewhere.</p></div></div>
+   <div class="faq-item"><button class="faq-q">Do you only work in Secunda?</button><div class="faq-a"><p>We focus on Secunda and Embalenhle, but we're happy to take on professional projects elsewhere.</p></div></div>
    <div class="faq-item"><button class="faq-q">How much will it cost?</button><div class="faq-a"><p>Pricing depends on what you need. Use the quote builder above or message us and we'll give you an honest, affordable estimate.</p></div></div>
   </div>
  </div>
@@ -402,7 +424,7 @@ footer{background:var(--cream);border-top:1px solid #e6dfd3;padding:40px 0 30px}
  <div class="container reveal">
   <div class="eyebrow">Get in touch</div>
   <h2 class="section-heading">Have a project in mind?</h2>
-  <p>Whether you're starting a new business or looking to improve your online presence, we'd love to hear about your ideas.</p>
+  <p>Tell us about your business and what you need. We'll come back with a clear plan and a fair quote.</p>
   <a href="https://wa.me/27639894916?text=Hello%2C%20I'm%20interested%20in%20your%20web%20development%20services." class="button" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
   <div class="contact-details">
    <p><strong>Email:</strong> <a href="mailto:lebohangdudu@gmail.com">lebohangdudu@gmail.com</a></p>
@@ -445,9 +467,6 @@ const burger=$('#burger'), links=$('#links');
 burger.onclick=()=>{burger.classList.toggle('open');links.classList.toggle('open')};
 $$('a',links).forEach(a=>a.onclick=()=>{burger.classList.remove('open');links.classList.remove('open')});
 
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
-$$('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
 
 // active nav link
 const secs=$$('section[id]'), nav=$$('a[href^="#"]',links);
@@ -455,7 +474,7 @@ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.forEach(a=>a
   new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+s.id))}),{rootMargin:'-45% 0px -50% 0px'}).observe(s));
 
 // typing rotator
-const words=['startups','small businesses','entrepreneurs','local shops','dreamers'], rot=$('#rotator');
+const words=['startups','small businesses','entrepreneurs','local shops','dreamers','professional businesses','established firms','growing companies','ambitious brands'], rot=$('#rotator');
 let wi=0,ci=0,del=false;
 (function type(){
   const w=words[wi];
